@@ -1,48 +1,41 @@
-Nightwatch is Tidelight’s persistent research and monitoring companion: it revisits relevant markets and prior hypotheses, checks what changed, and reports findings while the user is away. Its design goal is **supervised autonomy with strong boundaries**, not permissionless trading.
+# Nightwatch
 
-## Operating loop
+> **A persistent research and monitoring companion—designed for supervised autonomy, with clear user control and no permissionless trading.**
 
-1. Wake only on an approved schedule or configured material event trigger.
-2. Read fresh instrument snapshots and monitored hypotheses within the user’s permitted scope.
-3. Retrieve relevant updates and preserve source and observation times.
-4. Compare new information with the previous thesis, counterevidence, and invalidation conditions.
-5. Apply deterministic account, risk, and mode policy before proposing any action.
-6. Record an auditable timeline entry and notify the user when configured.
-7. Pause, request review, or produce a clearly labeled paper proposal.
-8. Reconcile later observations with the original rationale without rewriting it.
+Nightwatch revisits relevant markets and prior hypotheses, checks what changed, and reports findings while the user is away.
 
-## Trigger and permission model
+## Monitoring cycle
 
-Each watcher should state its target, data permissions, schedule, thresholds, notification preference, expiration, and pause control. Users should be able to inspect exactly what will be monitored. Quiet hours and delivery settings must be respected. A provider outage should produce a visible degraded or missed-check state, never a false “all clear.”
+| Step | Activity | Record or control |
+| --- | --- | --- |
+| **1 · Trigger** | Wake on an approved schedule or configured material event | Trigger reason and execution time |
+| **2 · Observe** | Read permitted hypotheses and fresh instrument snapshots | Source and observation timestamps |
+| **3 · Compare** | Assess new information against prior thesis, counterevidence, invalidation conditions | Versioned change summary |
+| **4 · Apply policy** | Check account, risk, and mode before proposing an action | Deterministic result, including blocked proposals |
+| **5 · Notify or pause** | Send configured alert, request review, or present a paper proposal | Delivery state and user control |
+| **6 · Reconcile** | Compare later observations with original rationale | Append-only outcome record |
 
-Monitoring permission is not trading permission. A simulated paper event must be labeled as simulated and use a distinct ledger. No background process should create a live exchange order based on a research result.
+## User control and safety
 
-## Timeline and evidence
+Each watcher should disclose its target, data permissions, schedule, thresholds, notification preference, expiration, and pause control. Users should be able to inspect exactly what is monitored. Respect quiet hours and delivery settings. A provider outage becomes a visible degraded or missed-check state, never a false “all clear.”
 
-A useful event timeline includes:
+> Monitoring permission is not trading permission. Paper events must be labeled simulated and kept in a distinct ledger. No background process should create a live exchange order from research.
 
-- Trigger reason and execution time.
-- Source updates and their publication/retrieval timestamps.
-- Previous and current thesis versions.
-- Supporting and opposing evidence changes.
-- Market observations and their exact instrument identity.
-- Risk and policy checks, including blocked proposals.
-- Notification delivery or failure state.
-- User approvals, edits, pauses, and paper-only records.
+## Evidence timeline
 
-Every timeline item should link to its evidence and state whether it is observed, model-generated, or simulated.
+A timeline should link every change to its evidence and label whether it is **observed**, **model-generated**, or **simulated**. Capture trigger and execution time, source publication/retrieval times, thesis versions, evidence changes, exact instrument identity, risk checks, notification delivery state, and user approvals or pauses.
 
-## Reliability controls
+<details>
+<summary><strong>Reliability and operational controls</strong></summary>
 
-Use bounded schedules, deduplication, idempotent jobs, retry limits, provider timeouts, and explicit cancellation. Apply per-user quotas and prevent one user’s state from appearing in another account. Maintain an append-only audit trail that excludes secrets. Track expected versus completed checks so a quiet system can be distinguished from a broken one.
+Use bounded schedules, deduplication, idempotent jobs, retry limits, provider timeouts, cancellation, and per-user quotas. Prevent cross-account state access. Keep secrets out of append-only audit records. Track expected versus completed checks so quiet markets can be distinguished from a broken monitor.
 
-## Daily summaries and alerts
+Daily summaries prioritize changes to active hypotheses, stale or missing data, risk conditions, and upcoming events. Alerts explain what changed, why it matched, what evidence supports it, and what remains uncertain. Avoid alarmist wording and duplicate notifications.
 
-Summaries should prioritize changes to active hypotheses, stale or missing data, risk conditions, and upcoming events. Alerts should be specific and actionable in the informational sense: explain what changed, why it matched the watcher, what evidence supports it, and where uncertainty remains. Avoid alarmist language and duplicate notifications.
+</details>
 
-## Current and planned status
-
-Repository materials and the live product surface identify Nightwatch monitoring, alerts, and paper workflows as existing foundations. Durable evidence timelines, resilient scheduling and delivery, explicit missed-run accounting, and broad replay/export coverage are targets that require direct implementation and verification. A working background job or email alone does not establish that the end-to-end monitoring experience is complete.
+> [!NOTE]
+> **Current foundation:** repository materials and the product surface identify Nightwatch monitoring, alerts, and paper workflows. **Targets requiring direct verification:** durable evidence timelines, resilient scheduling and delivery, missed-run accounting, and broad replay/export coverage. A background job or email alone does not prove the full monitoring journey works.
 
 ---
 
