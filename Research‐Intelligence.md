@@ -1,61 +1,77 @@
-Research is Tidelight’s primary sense-making engine. Its objective is **defensible, source-bounded financial understanding**, not confident prose at any cost.
+# Research Intelligence
 
-## Reliability-first research
+> **Purpose:** turn financial questions into source-bounded understanding—not confident prose at any cost.
 
-Tidelight’s repository and project materials identify server-side model and data integrations, including Qwen, Gemini, AgentKey, and market or research providers. The target architecture strengthens them with health-aware adapters and explicit boundaries:
+Tidelight’s repository and project materials identify server-side model and data integrations, including Qwen, Gemini, AgentKey, and market or research providers. Integrations are part of the foundation; provider configuration alone does not prove that each request succeeds or uses a given source.
 
-- Provider-specific status and bounded retries.
-- Request deadlines, cancellation, and durable job state where supported.
-- Schema validation for model and data-provider responses.
-- Circuit breaking and useful degraded behavior.
-- Caching that preserves retrieval time and never presents stale data as current.
-- Clear disclosure when a provider is unavailable or a capability is limited.
+## A reliable research path
 
-Provider presence in configuration does not prove that every request uses it successfully. Health checks should establish that the selected provider actually completes a representative request.
+| Step | Research discipline |
+| --- | --- |
+| **Scope** | Set entity, instrument, horizon, user scope, and as-of time. |
+| **Retrieve** | Identify sources and preserve publication and retrieval times. |
+| **Assess** | Separate source wording from interpretation; inspect support and contradiction. |
+| **Compare** | Show alternatives, coverage gaps, and assumptions. |
+| **Conclude** | State confidence basis, limitations, and what could change the view. |
 
-## Evidence-centered answer structure
+## Evidence-centered answer
 
-A strong research response should distinguish:
+A strong response distinguishes:
 
-1. **Question and scope** — entity, instrument, horizon, and as-of time.
-2. **Observed facts** — source-backed statements with publication and retrieval times.
-3. **Interpretation** — causal reasoning kept separate from source wording.
-4. **Supporting and opposing evidence** — evidence that bears on each material claim.
-5. **Coverage and gaps** — sources or relevant perspectives not found.
-6. **Scenarios** — plausible alternatives, assumptions, and conditions that would change the conclusion.
-7. **Instrument context** — issuer, tokenized representation, or derivative, with the distinction stated.
-8. **Limitations** — stale, missing, low-quality, inaccessible, or non-independent inputs.
+- **Question and scope:** entity, instrument, horizon, and as-of time.
+- **Observed facts:** source-backed statements with publication and retrieval times.
+- **Interpretation:** reasoning kept separate from source wording.
+- **Supporting and opposing evidence:** material considerations on both sides.
+- **Coverage and gaps:** relevant perspectives not found or unavailable.
+- **Scenarios:** plausible alternatives and invalidation conditions.
+- **Instrument context:** issuer, tokenized representation, or derivative.
+- **Limitations:** stale, missing, low-quality, inaccessible, or non-independent inputs.
 
-Citations should point as close as possible to the statements they support. An article citation does not independently verify every claim in that article.
+Citations should sit next to the statements they support. Citing an article does not independently verify every claim in it.
+
+<details>
+<summary><strong>Reliability controls for providers</strong></summary>
+
+The target architecture strengthens current model and data integrations with provider-specific health status, bounded retries, request deadlines, cancellation, durable job state where supported, schema validation, circuit breaking, and useful degraded behavior. Cache entries retain retrieval time and are never presented as current when stale. Users see when a provider is unavailable or a capability is limited.
+
+Health checks should verify that the selected provider completes a representative request; a configured provider is not evidence of a successful request path.
+
+</details>
 
 ## Time integrity
 
-Record the relevant clocks separately:
+| Clock | Meaning |
+| --- | --- |
+| **Event time** | When the market or company event occurred |
+| **Publication time** | When the source made the information available |
+| **Retrieval time** | When Tidelight obtained the source |
+| **Observation time** | Completion time of a candle or quote observation |
+| **Decision time** | When the research or strategy judgment was recorded |
+| **As-of time** | The knowledge boundary used for an analysis |
 
-- Event time.
-- Source publication time.
-- Provider retrieval time.
-- Market candle completion or quote-observation time.
-- Strategy or research decision time.
-- Current as-of time.
-
-Historical evaluation must not import sources or observations that became available later. Preserve timezone and granularity; label estimates and delayed feeds. Do not treat an issuer’s ordinary shares as interchangeable with a venue-specific tokenized or derivative instrument.
+Historical evaluation must not use sources or observations published later. Preserve timezone and granularity; label estimates and delayed feeds. Do not treat ordinary shares as interchangeable with a venue-specific tokenized or derivative instrument.
 
 ## Model governance
 
-Language models may summarize, compare, and propose hypotheses. They must not decide application permissions, invent source records, silently override risk policy, or turn an uncertain statement into a verified fact. Record model identity and prompt or workflow version where practical, validate structured output, and retain a human-readable path to the underlying evidence.
+> **Models may summarize, compare, and propose hypotheses. They do not verify their own claims or grant application permissions.**
 
-## Evaluation program
+Where practical, record model identity and workflow version, validate structured output, and keep a human-readable path to underlying evidence. Application policy—not model output—controls permissions and risk rules.
 
-Evaluate research with a frozen question set and independently reviewed labels. Measure claim support, citation entailment, important omissions, contradiction handling, timestamp correctness, issuer/instrument identity, uncertainty calibration, and safe failure behavior. Report sample size, scoring rubric, adjudication, provider versions, and failures. Capture success is not equivalent to research quality.
+<details>
+<summary><strong>Evaluation program</strong></summary>
 
-## Example target response
+Use a frozen question set with independently reviewed labels. Measure claim support, citation entailment, important omissions, contradiction handling, timestamp correctness, issuer/instrument identity, uncertainty calibration, and safe failure behavior.
 
-For a question such as “Could this company be among the strongest earners next quarter?”, a useful answer would show dated earnings and guidance evidence; analyst expectations with source and coverage limits; relevant catalysts and counter-catalysts; consensus or market expectations where available; the exact instrument under discussion; uncertainty and alternative scenarios; and the observations that would change the assessment. It should not assert a ranking without a defined universe, metric, and evidence.
+Report the scoring rubric, sample size, adjudication, provider versions, and failures. A successful request or capture is not equivalent to research quality.
 
-## Current and planned status
+</details>
 
-The repository evidences financial research flows and AI/data-provider integrations as part of the current product foundation. The richer claim-level evidence graph, standardized contradiction scoring, frozen quality evaluation, and full audit contract described here are **target capabilities** and must be treated as planned until directly demonstrated and verified.
+## Example: earnings outlook
+
+For “Could this company be among the strongest earners next quarter?”, a useful response would present dated earnings and guidance evidence, analyst expectations with source and coverage limits, catalysts and counter-catalysts, the instrument in scope, uncertainty, alternatives, and observations that could change the view. It should not assert a ranking without a defined universe, metric, and evidence.
+
+> [!NOTE]
+> **Current foundation:** repository evidence includes financial research flows and AI/data-provider integrations. **Planned target capabilities:** a richer claim-level evidence graph, standardized contradiction scoring, frozen quality evaluation, and a complete audit contract. Treat these as planned until directly demonstrated and verified.
 
 ---
 
