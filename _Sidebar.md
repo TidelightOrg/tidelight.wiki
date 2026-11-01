@@ -1,11 +1,11 @@
-### Tidelight Wiki
+### TIDELIGHT
 
-- [🏠 Home](Home)
+- [⌂ Home](Home)
 - [Mission & Vision](Mission%E2%80%90and%E2%80%90Vision)
 - [Platform Overview](Platform%E2%80%90Overview)
-- [Decision Architecture](Decision%E2%80%90Intelligence%E2%80%90Architecture)
+- [Decision Intelligence OS](Decision%E2%80%90Intelligence%E2%80%90Architecture)
 
-**Intelligence Engines**
+**INTELLIGENCE**
 
 - [Research Intelligence](Research%E2%80%90Intelligence)
 - [Evidence Graph](Evidence%E2%80%90Graph)
@@ -14,11 +14,15 @@
 - [Nightwatch](Nightwatch)
 - [Decision Capsules](Decision%E2%80%90Capsules)
 
-**Build & Verify**
+**DELIVERY & TRUST**
 
 - [Implementation Roadmap](Phased%E2%80%90Implementation%E2%80%90Roadmap)
 - [Engineering Standards](Engineering%E2%80%90Standards)
 - [Verification Metrics](Verification%E2%80%90and%E2%80%90Success%E2%80%90Metrics)
-- [Design Principles](Design%E2%80%90and%E2%80%90Experience)
+- [Design & Experience](Design%E2%80%90and%E2%80%90Experience)
 - [Developer Ecosystem](Developer%E2%80%90Ecosystem)
 - [Contributing & Governance](Contributing%E2%80%90and%E2%80%90Governance)
+
+---
+
+*Vision, architecture, and roadmap describe the intended direction. Capability status is stated on each page.*
