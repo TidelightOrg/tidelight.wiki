@@ -1,51 +1,50 @@
-Financial forecasts are often persuasive before an event and conveniently forgotten afterward. A **Decision Capsule** is a proposed record that preserves exactly what a researcher believed at a particular time and later records what happened without silently rewriting the original.
+# Decision Capsules
 
-The goal is auditable, falsifiable, accountable research—not unwarranted certainty in predictions.
+> **A Decision Capsule preserves what was believed, what supported it, and what happened next—without rewriting the past.**
 
-## Capsule lifecycle
+Financial forecasts can sound persuasive before an event and disappear from view afterward. A Capsule is a **proposed** record for auditable, falsifiable research, not a promise of predictive certainty.
 
-```text
-Draft → Freeze the original judgment → Optional explicit paper authorization
-  → Monitor evidence and outcomes → Review at the declared horizon
-  → Append a result, explanation, and limitations
-```
+## Lifecycle
 
-Freezing preserves the contemporaneous record. A later correction, changed thesis, or additional source creates a visible append or new version; it does not erase what was known earlier.
+1. **Draft** a scoped thesis and alternatives.
+2. **Freeze** the contemporaneous judgment and its evidence.
+3. **Authorize separately** any optional paper action.
+4. **Observe** new evidence through the declared horizon.
+5. **Review** the result and append the method, source, and limitations.
 
-## Required record
+> Freezing protects the original record. Later corrections or new evidence are visible additions, not silent edits.
 
-| Field | Purpose |
+## Record design
+
+| Record group | Fields to preserve |
 | --- | --- |
-| Capsule ID and schema version | Stable identity and migration context |
-| Created/frozen time | Establish what was known at the time |
-| Question, entity, instrument, horizon | Define scope and prevent ambiguous scoring |
-| Thesis and alternative scenarios | Preserve the forecast and competing explanations |
-| Claims and evidence references | Make support and contradiction inspectable |
-| Assumptions and invalidation conditions | State what could change the view |
-| Confidence basis | Explain uncertainty without false precision |
-| Strategy or paper reference | Link a separate experiment or simulated action when applicable |
-| Owner, permissions, visibility | Enforce private/public data boundaries |
-| Outcome window and evaluation method | Define a fair later review |
-| Result, source, and review time | Append observed outcome with provenance |
-| Limitations and reviewer notes | Preserve context and disagreement |
+| **Identity & scope** | Capsule ID, schema version, question, entity, instrument, horizon |
+| **Time & thesis** | Created/frozen time, original thesis, alternative scenarios |
+| **Evidence** | Claims, source references, support and contradiction |
+| **Uncertainty** | Assumptions, invalidation conditions, confidence basis |
+| **Access** | Owner, permissions, visibility, publication choices |
+| **Evaluation** | Outcome window, method, realized result, source, review time, limitations |
+| **Related work** | Strategy run or paper reference when applicable |
 
-## Evaluation discipline
+<details>
+<summary><strong>Evaluation and scoring guidance</strong></summary>
 
-Define measurable outcomes before the observation window ends. Separate forecast calibration from whether a trade made money. A sound process can lose money and a lucky process can profit. Choose appropriate reference classes and baselines, account for uncertainty and missing observations, and record unresolved outcomes rather than forcing a binary score.
+Define measurable outcomes before the observation window ends. Keep forecast calibration separate from whether a trade made money: a sound process can lose money, and a lucky process can profit.
 
-Evaluation should report the original forecast, realized observation, horizon, method, source, missing data, and any adjudication. When multiple outcomes or interpretations are possible, show the rubric and reviewer disagreement.
+Choose appropriate reference classes and baselines. Account for uncertainty and missing observations; preserve unresolved outcomes instead of forcing a binary score. Report the original forecast, realized observation, horizon, method, source, missing data, and adjudication. If interpretations differ, show the rubric and reviewer disagreement.
+
+</details>
 
 ## Privacy and publication
 
-A public Capsule may reveal research ideas. Publish only explicitly selected fields and source references that may legally be shared. Never expose private account identifiers, balances, positions, credentials, or personal notes through a public replay. Provide access revocation for future views while preserving the integrity of the original audit record under the applicable retention policy.
+A public Capsule can reveal research ideas. Publish only deliberately selected fields and shareable source references. Never expose private account identifiers, balances, positions, credentials, or personal notes in a public replay. Revoking future public access should not silently alter the integrity of the retained audit record, subject to the applicable retention policy.
 
-## Relationship to the product
+## Product integration
 
-Capsules should connect through stable, versioned identifiers to research replays, Strategy Lab, Nightwatch, REST, MCP, and SDK capabilities. Implement compatibility adapters rather than creating a separate source of duplicated truth. A research result should never implicitly create a paper action; any such association requires explicit authorization and a clear distinction between proposal and recorded simulation.
+The planned design connects Capsules through stable, versioned identifiers to research replays, Strategy Lab, Nightwatch, REST, MCP, and SDK capabilities. Compatibility adapters should avoid a second source of truth. A research result never implicitly creates a paper action; any association requires separate authorization and clear simulation labeling.
 
-## Current status
-
-Decision Capsules are a **proposed signature capability** in the Decision Intelligence OS vision. They are not described here as implemented. Their schemas, immutable or append-only guarantees, access policies, evaluation workflows, and consumer interfaces require design, implementation, security review, and end-to-end evidence.
+> [!NOTE]
+> **Status:** Decision Capsules are a proposed signature capability in the Decision Intelligence OS vision. Their schemas, append-only guarantees, access policies, evaluation workflow, and consumer interfaces still require design, implementation, security review, and end-to-end evidence.
 
 ---
 
