@@ -9,13 +9,13 @@
 
 ## Welcome
 
-Tidelight is a financial research and decision-intelligence platform focused on US equities, tokenized representations, stock perpetuals, and the market activity that continues beyond traditional trading sessions.
+Tidelight is a financial research and decision-intelligence platform focused on US equities, tokenized representations, stock perpetuals, and market activity beyond traditional trading sessions.
 
 Our ambition is not to generate more trading signals. It is to make important financial judgments **understandable before a decision, testable before exposure, and accountable after the outcome**.
 
-The platform connects research, market context, strategy testing, supervised paper workflows, and a developer ecosystem. This Wiki documents both the existing platform and the direction of **Tidelight Decision Intelligence OS**—the evolution toward a reproducible, evidence-first decision system.
+The platform connects research, market context, strategy testing, supervised paper workflows, and a developer ecosystem. This Wiki documents both existing foundations and the direction of **Tidelight Decision Intelligence OS**: an evolution toward a reproducible, evidence-first decision system.
 
-> **Project status:** This Wiki is a product vision and engineering roadmap, not a claim that every proposed capability is already shipped. Consult the [source repository](https://github.com/TidelightOrg/tidelight), [production application](https://tidelight.app), and [verification criteria](Verification-and-Success-Metrics) to determine current behavior. Each newly implemented milestone must be verified on its own merits.
+> **Project status:** This Wiki is a product vision and engineering roadmap; it does not claim every proposed capability is shipped. The repository currently labels Tidelight as early development and not ready for use. Check the [source repository](https://github.com/TidelightOrg/tidelight), [production application](https://tidelight.app), and [[Verification & Success Metrics|Verification-and-Success-Metrics]] for current evidence and limitations.
 
 ## Our north star
 
@@ -49,7 +49,7 @@ Monitoring, outcome evaluation, and learning
        ↺
 ```
 
-**The workflow is connected, but user actions are not implicit.** Following a research link must never silently submit orders, start automated trading, or change permissions.
+The workflow is connected, but user actions are not implicit. A research link must never silently submit orders, start automated trading, or change permissions.
 
 ## Explore the Wiki
 
@@ -66,20 +66,20 @@ Monitoring, outcome evaluation, and learning
 | [[Decision Capsules|Decision-Capsules]] | Timestamped, verifiable hypotheses and measured outcomes |
 | [[Phased Implementation Roadmap|Phased-Implementation-Roadmap]] | Phases 0–8, dependencies, milestones and exit gates |
 | [[Engineering Standards|Engineering-Standards]] | Architecture, security, operations and release quality |
-| [[Verification & Success Metrics|Verification-and-Success-Metrics]] | What evidence proves progress and how results are measured |
+| [[Verification & Success Metrics|Verification-and-Success-Metrics]] | Evidence proving progress and how results are measured |
 | [[Design & Experience|Design-and-Experience]] | Preserve the brand while improving the workstation |
 | [[Developer Ecosystem|Developer-Ecosystem]] | APIs, MCP, SDKs, packages and integration principles |
 | [[Contributing & Governance|Contributing-and-Governance]] | How changes are proposed, reviewed, shipped and maintained |
 
 ## What we will preserve
 
-Tidelight's visual identity, established layouts and navigation philosophy, production systems, user accounts, existing strategy and paper workflows, and developer integrations are **assets to strengthen—not foundations to discard**. Product polish is progressive, not a full redesign.
+Tidelight's visual identity, established layouts and navigation philosophy, production systems, user accounts, existing strategy and paper workflows, and developer integrations are **assets to strengthen**. Product polish is progressive, not a full redesign.
 
 ## What success looks like
 
-A new user can ask a real financial question, inspect evidence and counter-evidence, explore historical scenarios, assess realistic costs and risk, conduct a controlled paper rehearsal, and later evaluate the result—without losing provenance between steps. An independent reviewer can reproduce the critical calculations and verify the decision record.
+A new user can ask a real financial question, inspect evidence and counter-evidence, explore historical scenarios, assess realistic costs and risk, conduct a controlled paper rehearsal, and later evaluate the result—without losing provenance between steps. An independent reviewer can reproduce critical calculations and verify the decision record.
 
-**For the implementation order and proof required at every release, begin with the [[Phased Implementation Roadmap|Phased-Implementation-Roadmap]].**
+**For implementation order and proof required at every release, begin with the [[Phased Implementation Roadmap|Phased-Implementation-Roadmap]].**
 
 ---
 
