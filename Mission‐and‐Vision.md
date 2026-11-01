@@ -49,4 +49,4 @@ A person can trace a material conclusion to its sources, challenge it, reproduce
 
 ---
 
-**Continue:** [Platform Overview](Platform-Overview) · [Decision Intelligence OS](Decision-Intelligence-Architecture) · [Phased Roadmap](Phased-Implementation-Roadmap) · [Home](Home)
+**Continue:** [Platform Overview](./Platform%E2%80%90Overview) · [Decision Intelligence OS](./Decision%E2%80%90Intelligence%E2%80%90Architecture) · [Phased Roadmap](./Phased%E2%80%90Implementation%E2%80%90Roadmap) · [Home](./Home)
