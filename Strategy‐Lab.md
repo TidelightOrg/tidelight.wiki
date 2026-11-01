@@ -1,42 +1,46 @@
-Strategy Lab should help researchers **disprove weak trading ideas before risking capital**, not merely produce attractive equity curves. Existing Tidelight strategy and paper workflows are the foundation; rigorous, reusable evaluation is the intended advancement.
+# Strategy Lab
 
-## Research workflow
+> **Purpose:** disprove weak trading ideas before risking capital—not produce attractive equity curves without scrutiny.
 
-```text
-Hypothesis → Permitted signals → Frozen methodology
-  → Training period → Validation → Untouched holdout
-  → Costs and risk → Baseline comparison → Decision
-```
+Existing strategy experiments and paper workflows are the foundation. Reusable, rigorous evaluation is the intended advancement.
 
-## Experiment design
+## Experiment lifecycle
 
-Every run should define and preserve:
+| Stage | Required discipline |
+| --- | --- |
+| **1 · Hypothesis** | State the claim, instrument, timeframe, and permitted information set. |
+| **2 · Freeze method** | Version the strategy/configuration and parameter-selection process before evaluation. |
+| **3 · Split data** | Separate training, validation, and untouched holdout with documented boundaries. |
+| **4 · Model costs** | Include fees, spread, slippage, funding, and venue-specific assumptions. |
+| **5 · Compare** | Use credible benchmarks and placebo strategies, including cash or buy-and-hold where appropriate. |
+| **6 · Review** | Preserve metrics, trade log, drawdown path, and limitations with the run identity. |
 
-- The hypothesis, instrument, timeframe, and permitted information set.
-- Strategy code or configuration version and parameter-selection process.
-- Data source, snapshot identity, missingness, and timestamp conventions.
-- Training, validation, and holdout boundaries, including the reason for each split.
-- Fees, spread, slippage, funding, and other venue-specific assumptions.
-- Benchmark and placebo strategies, including a cash or buy-and-hold baseline where appropriate.
-- Metrics, trade log, drawdown path, and known limitations.
+> Never tune against an untouched holdout. Once a result informs another iteration, replace the holdout or relabel it as used.
 
-Never tune against the holdout set. If a result causes another iteration, the holdout is no longer untouched and should be replaced or relabeled.
+## Results that can be reviewed
 
-## Metrics to report
+| Measure | Reporting requirement |
+| --- | --- |
+| Return | Total and annualized values with exact convention |
+| Risk | Volatility, drawdown path, and calculation method |
+| Risk-adjusted performance | Formula, return frequency, risk-free assumption, and sample size |
+| Activity | Trade count, turnover, win/loss distribution, and exposure |
+| Friction | Fees, spread, slippage, and funding assumptions |
+| Context | Baselines, data boundaries, small samples, and overlapping observations |
 
-Report total and annualized return with the exact convention; volatility and drawdown; risk-adjusted measures with their calculation; trade count, turnover, win/loss distribution, and exposure; costs and funding; and comparison with stated baselines. Small samples and overlapping observations should be called out. A Sharpe ratio without its return frequency, risk-free assumption, and sample is not a complete result.
+## Robustness
 
-## Robustness checks
+Evaluate across market regimes; use walk-forward windows, parameter sensitivity, fee/slippage stress, alternative baselines, and placebo or randomized-signal tests where suitable. Check survivorship and look-ahead bias, corporate actions, missing candles, and venue-specific history. Record failed checks as well as passes.
 
-Use walk-forward evaluation, multiple market regimes, parameter sensitivity, fee and slippage stress, alternative baselines, and placebo or randomized-signal tests where appropriate. Check survivorship and look-ahead bias, corporate actions, missing candles, and venue-specific history. Record tests that fail as well as those that pass.
+<details>
+<summary><strong>Saved runs, publishing, and reuse</strong></summary>
 
-## Saved and shared runs
+A saved experiment should be reproducible from its method, data provenance, assumptions, and run identifier. Publishing exposes only selected public artifacts and discloses limitations. Copying a public strategy creates a distinct user-owned experiment and must not copy private portfolio state. Revocation disables future access while preserving audit history required by policy.
 
-A saved experiment should be reproducible from its method, data provenance, assumptions, and run identifier. Publishing should expose only the selected public artifacts and disclose limitations. Copying a public strategy creates a distinct user-owned experiment; it must not copy private portfolio state. Revocation should disable future access while preserving the audit history required by policy.
+</details>
 
-## Current and planned status
-
-The repository and product surfaces identify strategy experiments and paper workflows as existing foundations. Walk-forward controls, untouched holdout governance, broad baseline suites, robust cost modeling, and complete publish/copy/revoke lifecycle should be treated as planned or limited until their exact production paths are independently verified.
+> [!NOTE]
+> **Current foundation:** repository and product surfaces identify strategy experiments and paper workflows. **Planned or limited until verified:** walk-forward controls, untouched-holdout governance, broad baseline suites, robust cost modeling, and complete publish/copy/revoke lifecycle.
 
 ---
 
