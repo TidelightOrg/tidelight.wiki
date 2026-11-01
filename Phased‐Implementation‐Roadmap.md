@@ -1,82 +1,114 @@
-## How to read this plan
+# Phased Implementation Roadmap
 
-This roadmap upgrades the existing platform. It is **not a rebuild or a wholesale UI redesign**. Phases are dependency-aware; estimates are planning ranges, not promises. Independent tasks may run in parallel, but a dependent milestone is complete only after its acceptance criteria pass.
+> **Delivery principle:** strengthen the existing Tidelight platform in evidence-backed increments. This is not a rebuild or a wholesale redesign.
 
-**Priority:** P0 = foundational and release-critical; P1 = core differentiation; P2 = integrated polish and scale. Preserve working product journeys throughout delivery.
+Phases are dependency-aware. Estimates are planning ranges, not commitments; independent work may run in parallel. A phase is complete only when its exit evidence passes—not when time elapses or a pull request merges.
 
-| Phase | Focus | Priority | Indicative effort | Main gate |
+**Priority key:** **P0** foundation and release-critical · **P1** core differentiation · **P2** integrated polish and scale.
+
+## At a glance
+
+| Phase | Focus | Priority | Planning range | Exit gate |
 | --- | --- | --- | --- | --- |
 | **0** | Audit and architecture baseline | P0 | 3–5 working days | Inventory and test baseline approved |
-| **1** | Research reliability | P0 | 1–2 weeks | Independent quality-gated evaluation |
+| **1** | Research reliability | P0 | 1–2 weeks | Independent, quality-gated evaluation |
 | **2** | Evidence and provenance | P0 | 1–2 weeks | Claims trace to dated source passages |
-| **3** | Instrument identity and exposure | P0 | 1–2 weeks | Mappings and limitations are verified |
+| **3** | Instrument identity and exposure | P0 | 1–2 weeks | Mappings and limits verified |
 | **4** | Strategy experiment rigor | P1 | 2–3 weeks | Reproducible holdout and baseline results |
 | **5** | Liquidity and deterministic risk | P1 | 2–3 weeks | Cost and policy gates pass adversarial review |
-| **6** | Nightwatch reliability | P1 | 2–3 weeks | Scheduled monitoring and delivery are evidenced end to end |
-| **7** | Decision Capsules | P1 | 2–3 weeks | Frozen judgment and append-only outcome lifecycle works |
+| **6** | Nightwatch reliability | P1 | 2–3 weeks | Monitoring and delivery evidenced end to end |
+| **7** | Decision Capsules | P1 | 2–3 weeks | Frozen judgment and append-only outcomes work |
 | **8** | Developer ecosystem and scale | P2 | 2–4 weeks | Consumer-tested contracts and operational readiness |
 
-Effort assumes focused engineering capacity and may change after the Phase 0 audit. Phase completion is determined by evidence, not elapsed time.
+> Effort assumes focused engineering capacity and may change after the Phase 0 audit.
 
-## Phase 0 — Audit and architecture baseline
+<details>
+<summary><strong>Phase 0 — Audit and architecture baseline</strong></summary>
 
-**Work:** audit Research, Market Research, Strategy Lab, Nightwatch, market feeds, Supabase, SDK/MCP interfaces, security, and operations. Establish reproducible test baselines, map existing modules and contracts, and define migration and rollback paths. Verify production journeys rather than relying on historical smoke tests.
+**Work:** Audit Research, Market Research, Strategy Lab, Nightwatch, market feeds, Supabase, SDK/MCP interfaces, security, and operations. Establish reproducible test baselines, map current modules and contracts, and define migration and rollback paths. Verify production journeys rather than relying on historical smoke tests.
 
-**Exit:** reviewed system map; feature status inventory; baseline results; prioritized risks; approved schemas and ownership; rollback plan for each change.
+**Exit evidence:** Reviewed system map; feature-status inventory; baseline results; prioritized risks; approved schemas and ownership; rollback plan for each change.
 
-## Phase 1 — Research reliability
+</details>
 
-**Work:** provider health, timeouts, bounded retries, durable states, cancellation, schema checks, safe error reporting, and freshness-aware cache behavior. Add a frozen benchmark with independent labels for claim support, source alignment, omissions, contradiction handling, timestamps, instrument identity, calibration, and safe failure.
+<details>
+<summary><strong>Phase 1 — Research reliability</strong></summary>
 
-**Exit:** the benchmark is repeatable; results report the rubric, versions, sample size, failures, and adjudication; provider outage states are clear; no fabricated or unsupported claims are counted as success.
+**Work:** Provider health, timeouts, bounded retries, durable states, cancellation, schema checks, safe error reporting, and freshness-aware caching. Add a frozen benchmark with independent labels for claim support, source alignment, omissions, contradiction handling, timestamps, instrument identity, calibration, and safe failure.
 
-## Phase 2 — Evidence and provenance
+**Exit evidence:** Repeatable benchmark with rubric, versions, sample size, failures, and adjudication; clear provider outage states; no fabricated or unsupported claims counted as success.
 
-**Work:** normalized source and passage records; claim-to-evidence links; publication and retrieval timestamps; counterevidence and coverage states; integrity and rights metadata; inspectable lineage from answer to source.
+</details>
 
-**Exit:** critical claims can be inspected at their cited passages; stale or unavailable evidence is labeled; corrections remain traceable; access and redistribution policy is respected.
+<details>
+<summary><strong>Phase 2 — Evidence and provenance</strong></summary>
 
-## Phase 3 — Instrument identity and exposure
+**Work:** Normalized source and passage records; claim-to-evidence links; publication and retrieval timestamps; counterevidence and coverage states; integrity and rights metadata; inspectable answer-to-source lineage.
 
-**Work:** canonical issuer and product mapping across ordinary shares, tokenized spot instruments, and perpetual contracts; venue-specific identifiers and terms; source-backed exposure edges and effective intervals.
+**Exit evidence:** Critical claims inspectable at cited passages; stale or unavailable evidence labeled; corrections traceable; access and redistribution policy respected.
 
-**Exit:** users can identify the precise instrument behind a quote or scenario; ambiguous mappings are visible; issuer facts are not silently applied to a different product.
+</details>
 
-## Phase 4 — Strategy experiment rigor
+<details>
+<summary><strong>Phase 3 — Instrument identity and exposure</strong></summary>
 
-**Work:** freeze methodology before evaluation; separate training, validation, and untouched holdout; include walk-forward, benchmark, placebo, and sensitivity checks; report full metrics, trade logs, data boundaries, and costs. Preserve reproducible saved-run identity and clear publish, copy, and revoke behavior.
+**Work:** Canonical issuer and product mapping across ordinary shares, tokenized spot instruments, and perpetual contracts; venue-specific identifiers and terms; source-backed exposure edges and effective intervals.
 
-**Exit:** an independent reviewer can reproduce a run; holdout discipline is demonstrated; the strategy is compared with credible baselines; limitations and failed checks are reported.
+**Exit evidence:** Precise instrument behind each quote or scenario is identifiable; ambiguous mappings visible; issuer facts never silently applied to another product.
 
-## Phase 5 — Liquidity and deterministic risk
+</details>
 
-**Work:** instrument-specific spread, depth, funding, fees, slippage, and exit assumptions; stress scenarios; deterministic account, leverage, exposure, stale-data, mode, and data-rights checks. Keep policy outside model judgment.
+<details>
+<summary><strong>Phase 4 — Strategy experiment rigor</strong></summary>
 
-**Exit:** paper proposals show their assumptions and risk result; missing or stale inputs block or limit feasibility claims; adversarial tests confirm risk vetoes cannot be bypassed through model output.
+**Work:** Freeze methodology before evaluation; separate training, validation, and untouched holdout; add walk-forward, benchmark, placebo, and sensitivity checks; report full metrics, trade logs, data boundaries, and costs. Preserve reproducible saved-run identity and clear publish, copy, and revoke behavior.
 
-## Phase 6 — Nightwatch reliability
+**Exit evidence:** Independent run reproduction; demonstrated holdout discipline; comparison with credible baselines; reported limitations and failed checks.
 
-**Work:** scoped watcher configuration; bounded scheduling; deduplication and idempotency; missed-check accounting; evidence timelines; pause controls; resilient notifications; paper-only event boundaries; replay and export.
+</details>
 
-**Exit:** a complete scheduled run can be traced from trigger through evidence, policy, result, notification, and replay; outages are distinguished from quiet markets; no live-order authority is implied.
+<details>
+<summary><strong>Phase 5 — Liquidity and deterministic risk</strong></summary>
 
-## Phase 7 — Decision Capsules
+**Work:** Instrument-specific spread, depth, funding, fees, slippage, and exit assumptions; stress scenarios; deterministic account, leverage, exposure, stale-data, mode, and data-rights checks. Keep policy outside model judgment.
 
-**Work:** versioned capsule schema; freeze and append lifecycle; explicit scope and outcome horizon; privacy-safe publication; access control; source-linked evaluation; adapters to research, experiments, Nightwatch, REST, MCP, and SDKs.
+**Exit evidence:** Paper proposals show assumptions and risk results; missing or stale inputs block or limit feasibility claims; adversarial tests confirm model output cannot bypass risk vetoes.
 
-**Exit:** the original judgment cannot be silently rewritten; later evidence and outcomes are appended with provenance; private fields remain private; a reviewer can reproduce the declared evaluation.
+</details>
 
-## Phase 8 — Developer ecosystem and scale
+<details>
+<summary><strong>Phase 6 — Nightwatch reliability</strong></summary>
 
-**Work:** consistent API/MCP/SDK contracts; versioning and migration policy; authentication and quotas; package consumer tests; documented errors and rate limits; operational monitoring, recovery, and service ownership.
+**Work:** Scoped watcher configuration; bounded scheduling; deduplication and idempotency; missed-check accounting; evidence timelines; pause controls; resilient notifications; paper-only event boundaries; replay and export.
 
-**Exit:** current released clients work in fresh consumer environments; compatibility and limitations are documented; production operational evidence supports the stated service level.
+**Exit evidence:** Trace one complete scheduled run from trigger through evidence, policy, result, notification, and replay; distinguish outages from quiet markets; imply no live-order authority.
+
+</details>
+
+<details>
+<summary><strong>Phase 7 — Decision Capsules</strong></summary>
+
+**Work:** Versioned Capsule schema; freeze and append lifecycle; explicit scope and outcome horizon; privacy-safe publication; access control; source-linked evaluation; adapters to research, experiments, Nightwatch, REST, MCP, and SDKs.
+
+**Exit evidence:** Original judgment cannot be silently rewritten; later evidence and outcomes append with provenance; private fields remain private; reviewer can reproduce the declared evaluation.
+
+</details>
+
+<details>
+<summary><strong>Phase 8 — Developer ecosystem and scale</strong></summary>
+
+**Work:** Consistent API/MCP/SDK contracts; versioning and migration policy; authentication and quotas; package consumer tests; documented errors and rate limits; operational monitoring, recovery, and service ownership.
+
+**Exit evidence:** Released clients work in fresh consumer environments; compatibility and limitations documented; operational evidence supports stated service levels.
+
+</details>
 
 ## Cross-phase release discipline
 
-Every phase must include security and privacy review, accessibility and mobile checks for user-facing changes, localization where supported, observability, migration safety, rollback steps, and updated documentation. A merged PR alone does not complete a milestone.
+Every phase includes security and privacy review, accessibility and mobile checks for user-facing changes, localization where supported, observability, migration safety, rollback steps, and updated documentation.
 
-**No green status on build success alone.** Count a feature as complete only when it is implemented, tested, deployed, and supported by the evidence defined in [Verification & Success Metrics](Verification-and-Success-Metrics).
+> [!CAUTION]
+> A green build or merged pull request is not enough. Count a feature complete only when it is implemented, tested, deployed, and supported by the evidence in [Verification & Success Metrics](Verification-and-Success-Metrics).
 
 ---
 
