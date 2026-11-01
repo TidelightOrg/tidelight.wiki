@@ -7,17 +7,17 @@
 ---
 
 > [!IMPORTANT]
-> **Early development:** Tidelight is not ready for production use. This Wiki presents a mix of current foundations, proposed architecture, and planned work. A page describing a capability does not mean it is shipped. See [Verification & Success Metrics](Verification%E2%80%90and%E2%80%90Success%E2%80%90Metrics) for the evidence standard.
+> **Early development:** Tidelight is not ready for production use. This Wiki presents a mix of current foundations, proposed architecture, and planned work. A page describing a capability does not mean it is shipped. See [Verification & Success Metrics](./Verification%E2%80%90and%E2%80%90Success%E2%80%90Metrics) for the evidence standard.
 
 ## Start here
 
 | If you want to… | Begin with… |
 | --- | --- |
-| Understand why Tidelight exists | [Mission & Vision](Mission%E2%80%90and%E2%80%90Vision) |
-| See how product areas fit together | [Platform Overview](Platform%E2%80%90Overview) |
-| Explore the long-term system design | [Decision Intelligence OS](Decision%E2%80%90Intelligence%E2%80%90Architecture) |
-| Understand delivery order | [Phased Implementation Roadmap](Phased%E2%80%90Implementation%E2%80%90Roadmap) |
-| Learn how progress is verified | [Verification & Success Metrics](Verification%E2%80%90and%E2%80%90Success%E2%80%90Metrics) |
+| Understand why Tidelight exists | [Mission & Vision](./Mission%E2%80%90and%E2%80%90Vision) |
+| See how product areas fit together | [Platform Overview](./Platform%E2%80%90Overview) |
+| Explore the long-term system design | [Decision Intelligence OS](./Decision%E2%80%90Intelligence%E2%80%90Architecture) |
+| Understand delivery order | [Phased Implementation Roadmap](./Phased%E2%80%90Implementation%E2%80%90Roadmap) |
+| Learn how progress is verified | [Verification & Success Metrics](./Verification%E2%80%90and%E2%80%90Success%E2%80%90Metrics) |
 
 ## The idea
 
@@ -54,8 +54,8 @@ The aim is not to produce more trading signals. It is to make financial judgment
 <details>
 <summary><strong>Choose a route through the Wiki</strong></summary>
 
-- **Product & intelligence:** [Research Intelligence](Research%E2%80%90Intelligence) · [Evidence Graph](Evidence%E2%80%90Graph) · [Liquidity & Risk](Liquidity%E2%80%90and%E2%80%90Risk) · [Strategy Lab](Strategy%E2%80%90Lab) · [Nightwatch](Nightwatch) · [Decision Capsules](Decision%E2%80%90Capsules)
-- **Build & verify:** [Engineering Standards](Engineering%E2%80%90Standards) · [Design & Experience](Design%E2%80%90and%E2%80%90Experience) · [Developer Ecosystem](Developer%E2%80%90Ecosystem) · [Contributing & Governance](Contributing%E2%80%90and%E2%80%90Governance)
+- **Product & intelligence:** [Research Intelligence](./Research%E2%80%90Intelligence) · [Evidence Graph](./Evidence%E2%80%90Graph) · [Liquidity & Risk](./Liquidity%E2%80%90and%E2%80%90Risk) · [Strategy Lab](./Strategy%E2%80%90Lab) · [Nightwatch](./Nightwatch) · [Decision Capsules](./Decision%E2%80%90Capsules)
+- **Build & verify:** [Engineering Standards](./Engineering%E2%80%90Standards) · [Design & Experience](./Design%E2%80%90and%E2%80%90Experience) · [Developer Ecosystem](./Developer%E2%80%90Ecosystem) · [Contributing & Governance](./Contributing%E2%80%90and%E2%80%90Governance)
 
 Pages describe both current foundations and future direction. Treat a capability as shipped only when the implementation and verification evidence are linked. The roadmap defines sequence; verification defines proof.
 
