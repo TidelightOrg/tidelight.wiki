@@ -1,60 +1,52 @@
-## Mission
+# Mission & Vision
 
-**Help people understand what changed in financial markets by connecting dated evidence to transparent reasoning, realistic experiments, and decisions they can independently examine.**
+> **Our mission:** Make complex financial events easier to understand by connecting dated evidence to transparent reasoning, realistic experiments, and decisions people can examine for themselves.
 
-Financial markets do not pause when primary equity exchanges close. News, cross-market pricing, tokenized representations, and perpetual instruments create opportunities and risks that can be difficult to interpret. Tidelight exists to make that complexity navigable without pretending uncertain forecasts are facts.
+Tidelight is being built for markets that move across news cycles, exchange hours, and instrument types. It should make that complexity navigable while treating forecasts as uncertain and evidence as inspectable.
 
-## Vision
+## The vision
 
-**Make Tidelight the trusted intelligence layer between financial information and accountable action.**
+**A trusted intelligence layer between financial information and accountable action.**
 
-We envision a decision-intelligence system that preserves the path from an event to its evidence, from evidence to a testable scenario, and from a decision to its measured outcome. The aim is not to replace human judgment. It is to give people stronger grounds for making it.
+Tidelight’s intended decision loop is simple: understand an event, inspect its evidence, test a scenario, record a decision, and learn from the outcome. The system supports human judgment; it does not replace it.
 
-## Core promise
+## What Tidelight should make possible
 
-Tidelight should help a person:
+| A person needs to… | Tidelight should help them… |
+| --- | --- |
+| Get oriented | Understand what happened, when it happened, and why it may matter. |
+| Check a claim | Inspect dated sources, assumptions, contrary evidence, and uncertainty. |
+| Follow exposure | Distinguish an issuer from its shares, tokenized representations, and derivatives. |
+| Test an idea | Run reproducible research with explicit inputs, costs, and limitations. |
+| Learn over time | Preserve decisions and compare expectations with observed outcomes. |
 
-- Understand what happened and when.
-- Inspect the sources and assumptions behind each important claim.
-- See contrary evidence, uncertainty, and what could change the conclusion.
-- Understand which issuers and specific instruments may be exposed.
-- Test ideas with reproducible methods and explicit costs.
-- Preserve decisions and later compare them with observed outcomes.
-
-## Principles
+## Principles that guide the work
 
 ### Evidence before confidence
+A fluent explanation is not proof. Material claims should connect to dated evidence and distinguish observation from interpretation.
 
-A polished explanation is not proof. Material claims should point to dated source material, separate observation from interpretation, and communicate gaps clearly.
+### Uncertainty stays visible
+Show competing explanations and what could change a conclusion. Confidence needs an explainable basis; precision should never be manufactured.
 
-### Preserve uncertainty
+### Instruments keep their identity
+Related instruments can differ in price, market hours, liquidity, rights, and risk. Their relationship must not erase those differences.
 
-Show competing explanations and uncertainty instead of manufacturing precision. Confidence must have an explainable basis and should change when evidence changes.
+### Research can be examined again
+Preserve methods, inputs, timestamps, coverage, and limitations. Historical evaluation must avoid information that was unavailable at the time.
 
-### Respect instrument identity
+### People remain in control
+Research, alerts, and simulations are informational. Consequential actions require an explicit user-controlled step and a clear account of consequences.
 
-An issuer, its listed shares, a tokenized representation, and a perpetual contract are related but distinct. Their prices, hours, liquidity, rights, and risks can differ.
+### Claims match delivery
+Describe capabilities according to evidence. Distinguish planned work from implemented, tested, deployed, and independently verified behavior. The repository describes an early-stage project; the architecture and roadmap explain the intended direction.
 
-### Reproducible research
+<details>
+<summary><strong>How we define success</strong></summary>
 
-Record the method, inputs, timestamps, data coverage, and limitations needed to understand or repeat an analysis. Historical tests must not use information that was unavailable at the time.
+A person can trace a material conclusion to its sources, challenge it, reproduce the core analysis, understand its limits, and later evaluate the result. Another reviewer can inspect the same evidence without relying on undocumented model behavior.
 
-### Human authority
-
-Research, alerts, and simulations do not constitute trading permission. Any consequential action requires an explicit user-controlled step and a clear account of its consequences.
-
-### Trust through measured delivery
-
-Describe capabilities according to observed evidence. Separate planned, implemented, tested, deployed, independently verified, and limited states. The current repository labels the project as early development; this Wiki’s architecture and roadmap describe a direction, not a blanket production-readiness claim.
-
-## Who we serve
-
-Tidelight is designed for curious investors, independent researchers, developers, and market watchers who need a clearer way to study events across US equities and related digital-market instruments.
-
-## How we will know we are succeeding
-
-People can trace a material conclusion to its sources, challenge it, reproduce the core experiment, understand its limitations, and later evaluate the result. Independent reviewers can inspect the same evidence without relying on undocumented model behavior.
+</details>
 
 ---
 
-← [Home](Home) · [Platform Overview](Platform-Overview) · [Roadmap](Phased-Implementation-Roadmap)
+**Continue:** [Platform Overview](Platform-Overview) · [Decision Intelligence OS](Decision-Intelligence-Architecture) · [Phased Roadmap](Phased-Implementation-Roadmap) · [Home](Home)
