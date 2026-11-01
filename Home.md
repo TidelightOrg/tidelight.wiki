@@ -1,86 +1,87 @@
-# Tidelight — Intelligence Cloud
+# Tidelight Intelligence Cloud
 
-**See the signal between sessions.**  
-*From market events to evidence, from evidence to decisions, and from decisions to measurable outcomes.*
+> **See the signal between sessions.** Turn market events into traceable evidence, considered decisions, and measurable outcomes.
 
-[Website](https://tidelight.app) · [Source](https://github.com/TidelightOrg/tidelight) · [Developer docs](https://docs.tidelight.app) · [Status](https://status.tidelight.app)
+[**Explore the product →**](https://tidelight.app) · [Source repository](https://github.com/TidelightOrg/tidelight) · [Developer docs](https://docs.tidelight.app) · [Service status](https://status.tidelight.app)
 
 ---
 
-## Welcome
+> [!IMPORTANT]
+> **Project maturity:** Tidelight is in early development and is not ready for production use. This Wiki combines product direction, architecture proposals, and implementation plans; it does not mean each described capability is currently shipped. See the [repository](https://github.com/TidelightOrg/tidelight) and [Verification & Success Metrics](Verification%E2%80%90and%E2%80%90Success%E2%80%90Metrics) for evidence and current limits.
+
+## The idea
 
 Tidelight is a financial research and decision-intelligence platform focused on US equities, tokenized representations, stock perpetuals, and market activity beyond traditional trading sessions.
 
-Our ambition is not to generate more trading signals. It is to make important financial judgments **understandable before a decision, testable before exposure, and accountable after the outcome**.
+The goal is not to produce more trading signals. It is to make financial judgments **understandable before a decision, testable before exposure, and accountable after the outcome**. The long-term direction is a **Decision Intelligence OS** that connects research, market context, strategy validation, supervised paper workflows, and developer tools without losing provenance between steps.
 
-The platform connects research, market context, strategy testing, supervised paper workflows, and a developer ecosystem. This Wiki documents both existing foundations and the direction of **Tidelight Decision Intelligence OS**: an evolution toward a reproducible, evidence-first decision system.
-
-> **Project status:** This Wiki is a product vision and engineering roadmap; it does not claim every proposed capability is shipped. The repository currently labels Tidelight as early development and not ready for use. Check the [source repository](https://github.com/TidelightOrg/tidelight), [production application](https://tidelight.app), and [Verification & Success Metrics](Verification%E2%80%90and%E2%80%90Success%E2%80%90Metrics) for current evidence and limitations.
-
-## Our north star
+## North star
 
 > **Every financial decision should be explainable before it happens, testable before money is committed, and accountable afterward.**
 
-We are building a system that helps a researcher answer six questions:
+A researcher should be able to answer:
 
-1. **What happened?** Identify the original event and its timing.
-2. **What supports it?** Trace each material assertion to a credible, dated source.
-3. **What could prove it wrong?** Show conflicting evidence, alternative scenarios, and explicit invalidation conditions.
-4. **Which instruments are affected?** Preserve distinctions among issuer shares, tokenized spot products, and perpetual contracts.
-5. **What would this decision cost?** Model realistic market conditions, risk, and paper-execution constraints.
-6. **What happened afterward?** Record the observed outcome and evaluate the quality of the original judgment.
+| Decision question | What good looks like |
+| --- | --- |
+| What happened? | Identify the event, source, and timestamp. |
+| What supports the claim? | Trace material assertions to dated, inspectable evidence. |
+| What could prove it wrong? | Surface conflicting evidence, alternative scenarios, and invalidation conditions. |
+| What is exposed? | Distinguish issuers, shares, tokenized spot products, and perpetual contracts. |
+| What would a decision cost? | Account for liquidity, fees, slippage, and risk constraints. |
+| What happened afterward? | Compare the recorded thesis with observed outcomes and learn from the difference. |
 
-## The Tidelight decision loop
+## The decision loop
 
-```text
-Event or question
-       ↓
-Evidence discovery → Source and claim verification
-       ↓
-Issuer and instrument exposure mapping
-       ↓
-Competing hypotheses and historical analogs
-       ↓
-Strategy validation + liquidity and risk assessment
-       ↓
-Human-authorized paper decision
-       ↓
-Monitoring, outcome evaluation, and learning
-       ↺
-```
+1. **Observe** an event or frame a question.
+2. **Research** sources and verify material claims.
+3. **Map** affected issuers, instruments, catalysts, and risks.
+4. **Compare** competing hypotheses and historical analogs.
+5. **Validate** strategies and assess costs, liquidity, and risk.
+6. **Rehearse** a decision in a controlled paper workflow.
+7. **Review** outcomes and preserve the learning record.
 
-The workflow is connected, but user actions are not implicit. A research link must never silently submit orders, start automated trading, or change permissions.
+> Human authorization remains explicit. Research must never silently submit orders, start automated trading, or change account permissions.
+
+<details>
+<summary><strong>How to read this Wiki</strong></summary>
+
+Pages describe a combination of current foundations and future direction. Treat a capability as shipped only when implementation and verification evidence are linked. The roadmap defines sequence and release gates; the verification page defines what counts as proof.
+
+</details>
 
 ## Explore the Wiki
 
-| Start here | What you will find |
+### Product and intelligence
+
+| Page | Purpose |
 | --- | --- |
-| [Mission & Vision](Mission%E2%80%90and%E2%80%90Vision) | Purpose, long-term ambition, principles and users |
-| [Platform Overview](Platform%E2%80%90Overview) | Existing product surfaces and how they fit together |
-| [Decision Intelligence Architecture](Decision%E2%80%90Intelligence%E2%80%90Architecture) | End-to-end workflow, records, service boundaries and information flow |
-| [Research Intelligence](Research%E2%80%90Intelligence) | Source acquisition, reasoning, reliability and evaluation |
-| [Financial Evidence Graph](Evidence%E2%80%90Graph) | How facts, claims, issuers and scenarios become auditable |
-| [Liquidity & Risk Intelligence](Liquidity%E2%80%90and%E2%80%90Risk) | Market microstructure, execution feasibility and risk vetoes |
-| [Strategy Lab](Strategy%E2%80%90Lab) | Backtesting, walk-forward evaluation and placebo baselines |
-| [Nightwatch](Nightwatch) | Supervised monitoring, paper decisions and audit |
-| [Decision Capsules](Decision%E2%80%90Capsules) | Timestamped hypotheses and measured outcomes |
-| [Phased Implementation Roadmap](Phased%E2%80%90Implementation%E2%80%90Roadmap) | Phases 0–8, dependencies, milestones and exit gates |
-| [Engineering Standards](Engineering%E2%80%90Standards) | Architecture, security, operations and release quality |
-| [Verification & Success Metrics](Verification%E2%80%90and%E2%80%90Success%E2%80%90Metrics) | Evidence proving progress and how results are measured |
-| [Design & Experience](Design%E2%80%90and%E2%80%90Experience) | Preserve the brand while improving the workstation |
-| [Developer Ecosystem](Developer%E2%80%90Ecosystem) | APIs, MCP, SDKs, packages and integration principles |
-| [Contributing & Governance](Contributing%E2%80%90and%E2%80%90Governance) | How changes are proposed, reviewed, shipped and maintained |
+| [Mission & Vision](Mission%E2%80%90and%E2%80%90Vision) | Why Tidelight exists, who it serves, and the principles that guide it |
+| [Platform Overview](Platform%E2%80%90Overview) | Product surfaces and how they fit together |
+| [Decision Intelligence Architecture](Decision%E2%80%90Intelligence%E2%80%90Architecture) | Workflow, records, boundaries, and information flow |
+| [Research Intelligence](Research%E2%80%90Intelligence) | Source acquisition, reasoning, reliability, and evaluation |
+| [Financial Evidence Graph](Evidence%E2%80%90Graph) | Claims, evidence, entities, scenarios, and provenance |
+| [Liquidity & Risk Intelligence](Liquidity%E2%80%90and%E2%80%90Risk) | Feasibility, costs, exposure, and risk controls |
+| [Strategy Lab](Strategy%E2%80%90Lab) | Backtesting, holdouts, and robustness checks |
+| [Nightwatch](Nightwatch) | Supervised monitoring and decision review |
+| [Decision Capsules](Decision%E2%80%90Capsules) | Timestamped theses and measured outcomes |
 
-## What we will preserve
+### Build and verify
 
-Tidelight's visual identity, established layouts and navigation philosophy, production systems, user accounts, existing strategy and paper workflows, and developer integrations are **assets to strengthen**. Product polish is progressive, not a full redesign.
+| Page | Purpose |
+| --- | --- |
+| [Phased Implementation Roadmap](Phased%E2%80%90Implementation%E2%80%90Roadmap) | Phases 0–8, dependencies, milestones, and exit gates |
+| [Engineering Standards](Engineering%E2%80%90Standards) | Architecture, security, operations, and release quality |
+| [Verification & Success Metrics](Verification%E2%80%90and%E2%80%90Success%E2%80%90Metrics) | Evidence and measures used to assess progress |
+| [Design & Experience](Design%E2%80%90and%E2%80%90Experience) | Interaction principles and product experience direction |
+| [Developer Ecosystem](Developer%E2%80%90Ecosystem) | APIs, MCP, SDKs, packages, and integration principles |
+| [Contributing & Governance](Contributing%E2%80%90and%E2%80%90Governance) | Proposal, review, release, and maintenance practices |
 
-## What success looks like
+## What success means
 
-A new user can ask a real financial question, inspect evidence and counter-evidence, explore historical scenarios, assess realistic costs and risk, conduct a controlled paper rehearsal, and later evaluate the result—without losing provenance between steps. An independent reviewer can reproduce critical calculations and verify the decision record.
+A user can investigate a real financial question, inspect evidence and counter-evidence, compare scenarios, assess realistic costs and risk, rehearse a controlled paper decision, and later evaluate the result. An independent reviewer can reproduce critical calculations and follow the decision record back to its sources.
 
-**For implementation order and proof required at every release, begin with the [Phased Implementation Roadmap](Phased%E2%80%90Implementation%E2%80%90Roadmap).**
+**Start with the [roadmap](Phased%E2%80%90Implementation%E2%80%90Roadmap) for delivery order and the [verification plan](Verification%E2%80%90and%E2%80%90Success%E2%80%90Metrics) for release evidence.**
 
 ---
 
-**Official links:** [Product](https://tidelight.app) · [Research](https://tidelight.app/research) · [Judge evidence](https://tidelight.app/judge) · [Developer docs](https://docs.tidelight.app) · [GitHub](https://github.com/TidelightOrg/tidelight)
+[Product](https://tidelight.app) · [Research](https://tidelight.app/research) · [Judge evidence](https://tidelight.app/judge) · [Developer docs](https://docs.tidelight.app) · [GitHub](https://github.com/TidelightOrg/tidelight)
