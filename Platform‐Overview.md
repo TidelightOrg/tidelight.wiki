@@ -1,42 +1,61 @@
-Tidelight is an integrated ecosystem, not a single trading bot. This page distinguishes **existing product areas** from **proposed advancements**. A feature in source code does not by itself prove production health or research quality; verify the precise user journey and its evidence.
+# Platform Overview
 
-## Existing product areas and their evolution
+> **Tidelight is an integrated decision-intelligence ecosystem.** Its product areas connect market context, evidence-led research, controlled experimentation, risk awareness, and reviewable decisions.
 
-| Area | Current foundation | Planned advancement |
+This overview separates the repository’s current foundation from its intended evolution. A feature visible in code is not, by itself, proof of production availability or quality.
+
+## Product map
+
+| Product area | Current foundation | Intended evolution |
 | --- | --- | --- |
-| **Research / Market Research** | Source-aware financial research, event analysis, issuer context, and guided AI-assisted workflows | More reliable orchestration, claim validation, contradiction modeling, and durable evidence graphs |
-| **Markets / Overview** | Market context, quotes, watchlists, and asset or instrument discovery | As-of snapshots, reliable instrument mapping, liquidity context, and scenario relationships |
-| **Strategy Lab** | Historical strategy experiments, risk and performance metrics | Multiple baselines, walk-forward controls, realistic venue costs, and stronger alpha skepticism |
-| **Nightwatch** | Monitoring, alerts, supervised decisions, and paper workflows | Continuously evaluated hypotheses, bounded autonomous research, and measured outcomes |
-| **Stock perpetual paper desk** | A simulated environment for studying stock-perpetual ideas | Better contract-aware cost and risk analysis; no real exchange execution is implied |
-| **Developer ecosystem** | Repository evidence of REST, MCP, and SDK/package work | Consistent versioned contracts, authorization, examples, and consumer-tested releases |
-| **Accounts and operations** | Supabase-backed authentication and data policies appear in the implementation | Auditable controls, retention and recovery guarantees, and service-level evidence |
+| **Research** | Financial research and AI-assisted event analysis | Source-linked claims, contradiction handling, and durable evidence relationships |
+| **Markets** | Market context, quotes, watchlists, and instrument discovery | Clear as-of times, robust identity mapping, liquidity context, and cross-instrument scenarios |
+| **Strategy Lab** | Historical strategy experiments and risk/performance measures | Baselines, walk-forward controls, venue costs, and stronger robustness checks |
+| **Nightwatch** | Monitoring, alerts, supervised decisions, and paper workflows | Bounded continuous research, evaluated hypotheses, and measured outcomes |
+| **Stock-perpetual paper desk** | A simulated space for studying stock-perpetual ideas | Contract-aware cost and risk analysis; no live execution is implied |
+| **Developer ecosystem** | Repository evidence of REST, MCP, and SDK/package work | Stable contracts, permissions, examples, and consumer-tested releases |
+| **Accounts & operations** | Supabase-backed authentication and data-policy foundations | Auditable controls, retention, recovery, and service-level evidence |
 
-The exact status of each capability can change. The project repository currently labels Tidelight as early development and not ready for use. See the [repository](https://github.com/TidelightOrg/tidelight) and [verification policy](Verification-and-Success-Metrics).
+## The intended decision loop
 
-## How the parts connect
+1. **Frame** a question about an event, issuer, or instrument.
+2. **Gather** dated sources and market context, retaining coverage and freshness limits.
+3. **Interpret** evidence while exposing assumptions, disagreement, and uncertainty.
+4. **Test** a hypothesis against appropriate historical or scenario baselines.
+5. **Assess** instrument-specific liquidity, costs, and risk under stated conditions.
+6. **Record** the rationale and what would change the decision.
+7. **Review** the outcome against what was knowable at the time.
 
-1. **Research** frames a question, retrieves relevant information, and presents its sources and uncertainty.
-2. **Market context** helps identify relevant issuers and instruments, with each feed’s timestamps and limitations visible.
-3. **Strategy Lab** examines whether a hypothesis survives historical testing and suitable comparison baselines.
-4. **Liquidity and risk analysis** evaluates whether an instrument and assumed position are feasible under stated conditions.
-5. **Nightwatch** revisits approved hypotheses and records changes within explicit permissions and paper boundaries.
-6. **Decision records** are the proposed connective layer that preserves what was known, assumed, decided, and later observed.
-7. **Developer interfaces** expose supported capabilities through documented, permission-aware contracts.
+The [Decision Intelligence OS](Decision-Intelligence-Architecture) describes the proposed connective architecture. [Decision Capsules](Decision-Capsules) describe the proposed durable record.
 
 ## Product boundaries
 
-- Tidelight is an informational research product, not financial advice.
-- Research output is not an order instruction or a guarantee of correctness.
-- Paper workflows are simulations. They do not hold assets, manage customer funds, or place exchange orders.
-- Issuer shares, tokenized products, and derivatives are different instruments with different terms and risks.
-- Every external data source can be delayed, unavailable, incomplete, or limited by redistribution rights.
-- Planned architecture in this Wiki must not be described as shipped until it is implemented and verified.
+> [!IMPORTANT]
+> Tidelight is an informational research product. Research is not financial advice, an order instruction, or a guarantee of correctness. Paper workflows are simulations: they do not hold assets, manage customer funds, or place exchange orders.
+
+- Issuers, listed shares, tokenized representations, and derivatives are distinct instruments with different terms and risks.
+- External data may be delayed, unavailable, incomplete, or restricted by source terms.
+- Planned architecture must not be represented as shipped until implementation and verification support the claim.
+
+<details>
+<summary><strong>How to interpret capability status</strong></summary>
+
+| Status | Evidence expected |
+| --- | --- |
+| Planned | Documented intent or roadmap entry. |
+| Implemented | Present in a named code path or service. |
+| Tested | A repeatable test demonstrates defined behavior. |
+| Deployed | Available in a named environment at a dated point in time. |
+| Verified | Independent or production evidence supports the stated user outcome. |
+
+These labels apply to a specific capability and version; they do not imply the status of the whole product.
+
+</details>
 
 ## Source of truth
 
-The [main repository](https://github.com/TidelightOrg/tidelight) is the product-code source of truth. Its product-evolution documentation may provide useful technical context, but dated claims should be checked against current code and production evidence. This Wiki documents the intended direction and delivery standards.
+The [main repository](https://github.com/TidelightOrg/tidelight) is the product-code source of truth. Its documentation provides technical context, but implementation and production claims should be checked against dated code, tests, and deployment evidence. The project currently describes itself as early development and not ready for use. See [Verification & Success Metrics](Verification-and-Success-Metrics).
 
 ---
 
-← [Home](Home) · [Mission & Vision](Mission-and-Vision) · [Decision Architecture](Decision-Intelligence-Architecture)
+**Explore:** [Mission & Vision](Mission-and-Vision) · [Product architecture](Decision-Intelligence-Architecture) · [Roadmap](Phased-Implementation-Roadmap) · [Home](Home)
