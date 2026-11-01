@@ -15,7 +15,7 @@ Our ambition is not to generate more trading signals. It is to make important fi
 
 The platform connects research, market context, strategy testing, supervised paper workflows, and a developer ecosystem. This Wiki documents both existing foundations and the direction of **Tidelight Decision Intelligence OS**: an evolution toward a reproducible, evidence-first decision system.
 
-> **Project status:** This Wiki is a product vision and engineering roadmap; it does not claim every proposed capability is shipped. The repository currently labels Tidelight as early development and not ready for use. Check the [source repository](https://github.com/TidelightOrg/tidelight), [production application](https://tidelight.app), and [[Verification & Success Metrics|Verification-and-Success-Metrics]] for current evidence and limitations.
+> **Project status:** This Wiki is a product vision and engineering roadmap; it does not claim every proposed capability is shipped. The repository currently labels Tidelight as early development and not ready for use. Check the [source repository](https://github.com/TidelightOrg/tidelight), [production application](https://tidelight.app), and [Verification & Success Metrics](Verification%E2%80%90and%E2%80%90Success%E2%80%90Metrics) for current evidence and limitations.
 
 ## Our north star
 
@@ -55,21 +55,21 @@ The workflow is connected, but user actions are not implicit. A research link mu
 
 | Start here | What you will find |
 | --- | --- |
-| [[Mission & Vision|Mission-and-Vision]] | Purpose, long-term ambition, principles and users |
-| [[Platform Overview|Platform-Overview]] | Existing product surfaces and how they fit together |
-| [[Decision Intelligence Architecture|Decision-Intelligence-Architecture]] | End-to-end workflow, records, service boundaries and information flow |
-| [[Research Intelligence|Research-Intelligence]] | Source acquisition, reasoning, reliability and evaluation |
-| [[Financial Evidence Graph|Evidence-Graph]] | How facts, claims, issuers and scenarios become auditable |
-| [[Liquidity & Risk Intelligence|Liquidity-and-Risk]] | Market microstructure, execution feasibility and risk vetoes |
-| [[Strategy Lab|Strategy-Lab]] | Backtesting, walk-forward evaluation and placebo baselines |
-| [[Nightwatch|Nightwatch]] | Supervised agents, monitoring, paper decisions and audit |
-| [[Decision Capsules|Decision-Capsules]] | Timestamped, verifiable hypotheses and measured outcomes |
-| [[Phased Implementation Roadmap|Phased-Implementation-Roadmap]] | Phases 0–8, dependencies, milestones and exit gates |
-| [[Engineering Standards|Engineering-Standards]] | Architecture, security, operations and release quality |
-| [[Verification & Success Metrics|Verification-and-Success-Metrics]] | Evidence proving progress and how results are measured |
-| [[Design & Experience|Design-and-Experience]] | Preserve the brand while improving the workstation |
-| [[Developer Ecosystem|Developer-Ecosystem]] | APIs, MCP, SDKs, packages and integration principles |
-| [[Contributing & Governance|Contributing-and-Governance]] | How changes are proposed, reviewed, shipped and maintained |
+| [Mission & Vision](Mission%E2%80%90and%E2%80%90Vision) | Purpose, long-term ambition, principles and users |
+| [Platform Overview](Platform%E2%80%90Overview) | Existing product surfaces and how they fit together |
+| [Decision Intelligence Architecture](Decision%E2%80%90Intelligence%E2%80%90Architecture) | End-to-end workflow, records, service boundaries and information flow |
+| [Research Intelligence](Research%E2%80%90Intelligence) | Source acquisition, reasoning, reliability and evaluation |
+| [Financial Evidence Graph](Evidence%E2%80%90Graph) | How facts, claims, issuers and scenarios become auditable |
+| [Liquidity & Risk Intelligence](Liquidity%E2%80%90and%E2%80%90Risk) | Market microstructure, execution feasibility and risk vetoes |
+| [Strategy Lab](Strategy%E2%80%90Lab) | Backtesting, walk-forward evaluation and placebo baselines |
+| [Nightwatch](Nightwatch) | Supervised monitoring, paper decisions and audit |
+| [Decision Capsules](Decision%E2%80%90Capsules) | Timestamped hypotheses and measured outcomes |
+| [Phased Implementation Roadmap](Phased%E2%80%90Implementation%E2%80%90Roadmap) | Phases 0–8, dependencies, milestones and exit gates |
+| [Engineering Standards](Engineering%E2%80%90Standards) | Architecture, security, operations and release quality |
+| [Verification & Success Metrics](Verification%E2%80%90and%E2%80%90Success%E2%80%90Metrics) | Evidence proving progress and how results are measured |
+| [Design & Experience](Design%E2%80%90and%E2%80%90Experience) | Preserve the brand while improving the workstation |
+| [Developer Ecosystem](Developer%E2%80%90Ecosystem) | APIs, MCP, SDKs, packages and integration principles |
+| [Contributing & Governance](Contributing%E2%80%90and%E2%80%90Governance) | How changes are proposed, reviewed, shipped and maintained |
 
 ## What we will preserve
 
@@ -79,7 +79,7 @@ Tidelight's visual identity, established layouts and navigation philosophy, prod
 
 A new user can ask a real financial question, inspect evidence and counter-evidence, explore historical scenarios, assess realistic costs and risk, conduct a controlled paper rehearsal, and later evaluate the result—without losing provenance between steps. An independent reviewer can reproduce critical calculations and verify the decision record.
 
-**For implementation order and proof required at every release, begin with the [[Phased Implementation Roadmap|Phased-Implementation-Roadmap]].**
+**For implementation order and proof required at every release, begin with the [Phased Implementation Roadmap](Phased%E2%80%90Implementation%E2%80%90Roadmap).**
 
 ---
 
