@@ -1,7 +1,7 @@
 ---
 
-**Tidelight — See the signal between sessions.**
+**TIDELIGHT** · *See the signal between sessions.*
 
-[Home](Home) · [Mission](Mission%E2%80%90and%E2%80%90Vision) · [Roadmap](Phased%E2%80%90Implementation%E2%80%90Roadmap) · [Verification](Verification%E2%80%90and%E2%80%90Success%E2%80%90Metrics) · [GitHub](https://github.com/TidelightOrg/tidelight) · [Product](https://tidelight.app)
+[Home](Home) · [Mission](Mission%E2%80%90and%E2%80%90Vision) · [Decision Intelligence OS](Decision%E2%80%90Intelligence%E2%80%90Architecture) · [Roadmap](Phased%E2%80%90Implementation%E2%80%90Roadmap) · [Verification](Verification%E2%80%90and%E2%80%90Success%E2%80%90Metrics) · [Repository](https://github.com/TidelightOrg/tidelight) · [Product](https://tidelight.app)
 
-*This Wiki documents both existing foundations and future architecture goals. Confirm capability status against current implementation and reproducible evidence.*
+> This Wiki describes current foundations and intended direction. Check capability status against the implementation and reproducible evidence.
