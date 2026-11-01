@@ -1,64 +1,73 @@
-A list of citations does not guarantee that a conclusion is justified. Decisions may depend on competing interpretations, indirect issuer exposure, instruments with different terms, and facts published at different times.
+# Financial Evidence Graph
 
-The **Financial Evidence Graph** is a target architecture for preserving those relationships so a researcher can inspect why a claim matters, where it originated, what contradicts it, and which scenarios or decisions depend on it.
+> **A citation points to a source. A graph explains how evidence, claims, instruments, and decisions relate.**
 
-## Core graph model
+The Financial Evidence Graph is a **target architecture** for inspecting why a claim matters, where it came from, what challenges it, and which scenarios or decisions depend on it.
 
-```text
-Event ──occurs_at──> Time
-  ├──reported_by──> Source ──contains──> Passage
-  ├──supports / contradicts──> Claim
-  ├──affects──> Issuer ──represented_by──> Instrument
-  └──informs──> Scenario ──tested_by──> Experiment ──captured_in──> Decision Capsule
-```
+## Relationship model
 
-Edges must be typed, sourced, time-bounded where appropriate, and accompanied by a rationale. The graph should distinguish direct facts from model-generated interpretations.
+| From | Relationship | To | Why it matters |
+| --- | --- | --- | --- |
+| Event | reported by | Source | Identify origin and timing |
+| Source | contains | Passage | Anchor a claim to a reviewable location |
+| Passage | supports / contradicts / qualifies | Claim | Make the evidence stance explicit |
+| Event or claim | affects | Issuer | Record the entity relationship |
+| Issuer | represented by | Instrument | Preserve product-specific distinctions |
+| Claim and exposure | inform | Scenario | Connect evidence to alternatives |
+| Scenario | tested by | Experiment | Preserve methodology and result |
+| Judgment | captured in | Decision Capsule | Keep the contemporaneous decision and outcome together |
 
-## Node types
+Edges should be typed, sourced, time-bounded where relevant, and accompanied by a rationale. Direct facts must remain distinct from model-generated interpretations.
 
-| Node | Required information |
+## Evidence quality
+
+| Dimension | Review question |
 | --- | --- |
-| **Source** | Canonical URL or identifier, publisher, title, publication time, retrieval time, rights and integrity metadata |
-| **Passage** | Source reference, precise location or excerpt bounds, language, and extraction method |
-| **Claim** | Clear proposition, scope, entity, effective time, review state, and confidence basis |
-| **Evidence relation** | Supports, contradicts, qualifies, or contextualizes; linked passage and rationale |
-| **Event** | What occurred, affected entities, event time, and source provenance |
+| **Relevance** | Does the passage bear directly on the claim? |
+| **Authority** | Is the source positioned to know; is it primary or independent? |
+| **Freshness** | Is it current for the stated question? |
+| **Specificity** | Does it cover the precise issuer, period, metric, and instrument? |
+| **Independence** | Are apparently separate sources repeating the same origin? |
+| **Contradiction** | What weakens the claim or supports another explanation? |
+| **Coverage** | Which important source classes or perspectives are missing? |
+| **Integrity** | Can the source and extracted passage be checked later? |
+
+> Keep these dimensions inspectable. An opaque composite score can imply more precision than the evidence supports.
+
+<details>
+<summary><strong>Target node contracts</strong></summary>
+
+| Node | Minimum information |
+| --- | --- |
+| **Source** | Canonical ID, publisher, title, publication and retrieval times, rights, integrity metadata |
+| **Passage** | Source reference, precise location or excerpt bounds, language, extraction method |
+| **Claim** | Proposition, scope, entity, effective time, review state, confidence basis |
+| **Evidence relation** | Support, contradiction, qualification, or context; passage and rationale |
+| **Event** | What occurred, affected entities, event time, provenance |
 | **Issuer** | Canonical company identity and relevant identifiers |
-| **Instrument** | Venue, product type, issuer relationship, trading terms, and effective interval |
-| **Scenario** | Hypothesis, horizon, assumptions, alternatives, and invalidation conditions |
-| **Experiment** | Method version, data snapshot, costs, baselines, metrics, and run result |
-| **Decision Capsule** | Frozen judgment, authorization boundary, and append-only outcome review |
+| **Instrument** | Venue, product type, issuer relationship, terms, effective interval |
+| **Scenario** | Hypothesis, horizon, assumptions, alternatives, invalidation conditions |
+| **Experiment** | Method version, data snapshot, costs, baselines, metrics, result |
+| **Decision Capsule** | Frozen judgment, authorization boundary, append-only outcome review |
 
-## Evidence quality dimensions
-
-- **Relevance:** Does the passage bear directly on this claim?
-- **Authority:** Is the source in a position to know, and is it primary or independent?
-- **Freshness:** Is the information current for the stated question?
-- **Specificity:** Does it address the precise issuer, period, metric, and instrument?
-- **Independence:** Are apparently separate sources repeating the same origin?
-- **Contradiction:** What evidence weakens the claim or supports another explanation?
-- **Coverage:** What important source classes or perspectives are missing?
-- **Integrity:** Can the referenced source and extracted passage be checked later?
-
-These dimensions should be inspectable. Avoid compressing them into an opaque score that suggests more precision than the evidence supports.
+</details>
 
 ## Temporal and provenance rules
 
-1. Preserve source publication and retrieval timestamps separately.
-2. Keep source revisions or snapshots where legally and technically permitted.
-3. Record the extraction/model version for derived claims.
+1. Preserve publication and retrieval timestamps separately.
+2. Retain source revisions or snapshots only where permitted and technically appropriate.
+3. Record extraction or model version for derived claims.
 4. Do not make a claim appear contemporaneous if its source was published later.
-5. Maintain issuer-to-instrument mappings with effective intervals and sources.
-6. Keep corrections and superseding evidence visible rather than rewriting history.
+5. Maintain issuer-to-instrument mappings with effective intervals and supporting sources.
+6. Keep corrections and superseding evidence visible; do not rewrite history.
 7. Respect licensing, access control, retention, and redistribution restrictions.
 
 ## Researcher experience
 
-The proposed interface should make the graph useful without overwhelming the reader: begin with a concise claim and its strongest evidence, show counterevidence beside it, and offer a traceable path through passages and exposure links. Freshness, missing coverage, and uncertain mappings should be visible. A diagram should be a navigation aid, not decoration that implies certainty.
+Start with a concise claim and its strongest evidence. Place counterevidence beside it, then provide a traceable route through source passages and exposure links. Make freshness, missing coverage, and uncertain mappings visible. The graph should help navigate evidence, not decorate a conclusion with false certainty.
 
-## Current status
-
-Tidelight already presents source-aware research as a product direction and foundation. A durable graph with normalized claim nodes, typed evidence edges, temporal exposure mappings, and systematic contradiction coverage is a **planned capability** unless a specific production journey and its persisted data are demonstrated.
+> [!NOTE]
+> **Status:** source-aware research is part of Tidelight’s foundation. A durable graph with normalized claim nodes, typed evidence edges, temporal exposure mappings, and systematic contradiction coverage is planned until a production workflow and persisted records are demonstrated.
 
 ---
 
